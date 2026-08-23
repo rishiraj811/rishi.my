@@ -3,6 +3,7 @@ description: I write, build, and collect fragments from life.
 url: "https://rishi.my"
 baseurl: ""
 timezone: America/Los_Angeles
+future: true
 
 collections:
   thought:
